@@ -1,5 +1,3 @@
-# tarot_mandala
-Mandala Astrológica
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
